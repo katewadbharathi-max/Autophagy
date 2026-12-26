@@ -21,8 +21,7 @@ Key Features
 Installation
 
 1. Clone this repository:bash
-git clone https://github.com/your-username/autophagy-python-analysis.git
-cd autophagy-python-analysis
+git clone https://github.com/katewadbharathi-max/Autophagy.git
 Use code with caution.
 2. Create a virtual environment (recommended) and install dependencies:bash
 python -m venv venv
